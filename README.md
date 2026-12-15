@@ -9,6 +9,8 @@
 | `emoji-mines/` | 表情扫雷（表情当地雷和旗子，棋盘与雷数可自定义） | MIT · [muan/emoji-minesweeper](https://github.com/muan/emoji-minesweeper) |
 | `2048/` | 2048 原版（键盘 + 触屏滑动） | MIT · [gabrielecirulli/2048](https://github.com/gabrielecirulli/2048) |
 | `snake/` | 贪吃蛇（20×20，滑屏 / 方向键 / 屏幕按键） | 自写，AGPL-3.0 |
+| `memory/` | 记忆翻牌（16 张配 8 对，记步数与时间，有最佳记录） | 自写，AGPL-3.0 |
+| `breakout/` | 打砖块（拖挡板接球，四排砖，三条命） | 自写，AGPL-3.0 |
 
 线上还有一款扫雷（四档难度）不在这个仓库里：它是 [lingyicute/YiMines](https://gitlab.com/lingyicute/YiMines) 的 fork，许可证 AGPL-3.0，单独放在 [Sobsh562u/YiMines](https://github.com/Sobsh562u/YiMines)。
 
