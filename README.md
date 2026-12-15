@@ -8,7 +8,7 @@
 |---|---|---|
 | `emoji-mines/` | 表情扫雷（表情当地雷和旗子，棋盘与雷数可自定义） | MIT · [muan/emoji-minesweeper](https://github.com/muan/emoji-minesweeper) |
 | `2048/` | 2048 原版（键盘 + 触屏滑动） | MIT · [gabrielecirulli/2048](https://github.com/gabrielecirulli/2048) |
-| `snake/` | 贪吃蛇（20×20，滑屏 / 方向键 / 屏幕按键） | 自写，MIT |
+| `snake/` | 贪吃蛇（20×20，滑屏 / 方向键 / 屏幕按键） | 自写，AGPL-3.0 |
 
 线上还有一款扫雷（四档难度）不在这个仓库里：它是 [lingyicute/YiMines](https://gitlab.com/lingyicute/YiMines) 的 fork，许可证 AGPL-3.0，单独放在 [Sobsh562u/YiMines](https://github.com/Sobsh562u/YiMines)。
 
@@ -29,4 +29,8 @@ python3 -m http.server 8080   # 然后打开 http://localhost:8080
 
 ## 许可证
 
-自写部分 MIT，见 [LICENSE](LICENSE)。第三方游戏各自的许可证与版权见 [THIRD-PARTY.md](THIRD-PARTY.md)。
+自写部分（入口页 + 贪吃蛇）**AGPL-3.0**，见 [LICENSE](LICENSE)。自 2026-12-15 起生效，此前版本按 MIT 分发，旧全文见 [LICENSE-MIT-old.txt](LICENSE-MIT-old.txt)。
+
+第三方游戏（表情扫雷、2048）保留各自的 MIT，版权与全文见 [THIRD-PARTY.md](THIRD-PARTY.md) 与 `licenses/`，不受主许可证覆盖。
+
+按 AGPL 第 13 条：凡通过网络提供这些页面（例如把 `index.html` 与 `snake/` 挂到站点），页面上都保留指向本仓库的源码入口。
